@@ -1,0 +1,159 @@
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #1c1c1c, #2e2e2e);
+  color: antiquewhite;
+  text-shadow: 1px 1px 2px #000;
+}
+
+
+h1 {
+  font-weight: bold;
+  color: antiquewhite;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px;
+  font-size: large;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: antiquewhite;
+  text-decoration: none;
+  padding: 5px 10px;
+  transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 5px;
+}
+
+
+.mobile-nav-toggle {
+  display: none;
+  font-size: 30px;
+  color: antiquewhite;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+@media (max-width: 768px) {
+  nav {
+    display: none;
+    flex-direction: column;
+    background-color: rgba(0, 0, 0, 0.8);
+    width: 100%;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    padding: 10px 0;
+  }
+
+  nav.show {
+    display: flex;
+  }
+
+  .mobile-nav-toggle {
+    display: block;
+  }
+}
+
+/* Hero section */
+.hero {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 40px 20px;
+  border-radius: 10px;
+  margin: 30px auto;
+  max-width: 800px;
+  text-align: center;
+}
+
+/* Headings */
+h2, h3 {
+  text-align: center;
+  margin-top: 30px;
+}
+
+/* Paragraphs */
+p {
+  max-width: 800px;
+  margin: 10px auto;
+  line-height: 1.6;
+  padding: 0 20px;
+}
+
+/* Services and About Sections */
+#services, #about {
+  margin: 40px auto;
+  max-width: 800px;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+}
+
+#services ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+#services li {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+/* CTA Button */
+.cta-button {
+  display: block;
+  margin: 20px auto;
+  background-color: #f57c00;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 18px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.cta-button:hover {
+  background-color: #ff9800;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.social-links ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.social-links a {
+  color: antiquewhite;
+  text-decoration: none;
+  font-size: 18px;
+}

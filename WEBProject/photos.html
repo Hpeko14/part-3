@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="keywords" content="locksmith photos, locksmith work, safe unlocking, door lock change, car key recovery" />
+  <meta name="author" content="Mack The Locksmith" />
+  <title>Photos | Mack The Locksmith</title>
+  <link rel="stylesheet" href="CSS/photos.css" />
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script src="js/photos.js"></script>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h1><strong>Mack The Locksmith</strong></h1>
+      <div class="mobile-nav-toggle" onclick="toggleMenu()">☰</div>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="photos.html">Photos</a>
+        <a href="contactus.html">Contact Us</a>
+        <a href="services.html">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="gallery-intro">
+      <h2>Work We Have Done Before</h2>
+    </section>
+
+    <section class="gallery">
+      <div class="photo-card">
+        <img src="Images/Safe.jpg" alt="Photo of a safe" />
+        <p>We unlock safes</p>
+      </div>
+
+      <div class="photo-card">
+        <img src="Images/Door knob.jpg" alt="Photo of a door knob" />
+        <p>Changing the locks in your home? We can assist with that too.</p>
+      </div>
+
+      <div class="photo-card">
+        <img src="Images/Door.jpg" alt="Photo of a locked door" />
+        <p>Lost your keys? We can open locked doors safely and quickly.</p>
+      </div>
+
+      <div class="photo-card">
+        <img src="Images/Vehicle.jpg" alt="Photo of a bakkie" />
+        <p>Misplaced your car keys or locked them inside? We've got you covered.</p>
+      </div>
+      <div id="lightbox" class="lightbox">
+  <span id="lightboxClose" class="lightbox-close">&times;</span>
+  <img id="lightboxImage" class="lightbox-img" src="" alt="" />
+  <div id="lightboxCaption" class="lightbox-caption"></div>
+  <button id="lightboxPrev" class="lightbox-nav prev">&#10094;</button>
+  <button id="lightboxNext" class="lightbox-nav next">&#10095;</button>
+</div>
+    </section>
+  </main>
+
+  <hr />
+
+  <footer>
+    <div class="container">
+      <p>📍 East London, South Africa</p>
+      <p>📞 Call us: +27 82 123 4567</p>
+      <p>📧 Email: <a href="mailto:contact@mackthelocksmith.co.za">contact@mackthelocksmith.co.za</a></p>
+      <div class="social-links">
+        <ul>
+          <li><a href="#"><i class="fab fa-facebook"></i> Facebook</a></li>
+          <li><a href="#"><i class="fab fa-instagram"></i> Instagram</a></li>
+          <li><a href="#"><i class="fab fa-whatsapp"></i> WhatsApp</a></li>
+        </ul>
+      </div>
+      <p>&copy; 2025 Mack The Locksmith Services | All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.querySelector('nav');
+      nav.classList.toggle('show');
+    }
+  </script>
+
+</body>
+</html>

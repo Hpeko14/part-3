@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="keywords" content="contact locksmith, locksmith East London, emergency locksmith, locksmith phone number, Mack The Locksmith contact" />
+  <meta name="author" content="Mack The Locksmith" />
+  <title>Contact Us | Mack The Locksmith</title>
+  <link rel="stylesheet" href="CSS/Contactus.css" />
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h1><strong>Mack The Locksmith</strong></h1>
+      <div class="mobile-nav-toggle" onclick="toggleMenu()">☰</div>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="photos.html">Photos</a>
+        <a href="contactus.html">Contact Us</a>
+        <a href="services.html">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <hr />
+
+  <main>
+    <section class="contact-intro">
+      <p>Prefer to send us a message? Fill out the form below and one of our team will get back to you shortly.</p>
+    </section>
+
+    <section class="card">
+      <form method="post" action="ThankYou.html">
+        <label for="Name">First Name:</label>
+        <input type="text" id="Name" name="Name" placeholder="e.g. Dupree" required />
+
+        <label for="Email">Email:</label>
+        <input type="email" id="Email" name="Email" placeholder="e.g. someone@gmail.com" required />
+
+        <label for="Phone">Phone Number:</label>
+        <input type="tel" id="Phone" name="Phone" placeholder="e.g. +2774534980" maxlength="10" required />
+
+        <label for="Message">Message:</label>
+        <textarea id="Message" name="Message" placeholder="Type your message here..." rows="4" required></textarea>
+
+        <label for="City">City:</label>
+        <select id="City" name="City">
+          <option value="East London">East London</option>
+          <option value="Mdantsane">Mdantsane</option>
+          <option value="King Williams Town">King Williams Town</option>
+        </select>
+          <div id="successPopup" class="popup">
+          <div class="popup-content">
+            <span class="close-btn" onclick="closePopup()">&times;</span>
+            <h3> Message Sent!</h3>
+            <p>Thank you for contacting Mack The Locksmith. We'll get back to you shortly.</p>
+          </div>
+        </div>
+
+        <button type="submit" class="cta-button">Submit</button>
+
+      </form>
+    </section>
+  </main>
+
+  <hr />
+
+  <footer>
+    <div class="container">
+      <p>📍 East London, South Africa</p>
+      <p>📞 Call us: +27 82 123 4567</p>
+      <p>📧 Email: <a href="mailto:contact@mackthelocksmith.co.za">contact@mackthelocksmith.co.za</a></p>
+      <div class="social-links">
+        <ul>
+          <li><a href="#"><i class="fab fa-facebook"></i> Facebook</a></li>
+          <li><a href="#"><i class="fab fa-instagram"></i> Instagram</a></li>
+          <li><a href="#"><i class="fab fa-whatsapp"></i> WhatsApp</a></li>
+        </ul>
+      </div>
+      <p>&copy; 2025 Mack The Locksmith Services | All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.querySelector('nav');
+      nav.classList.toggle('show');
+    }
+  </script>
+
+</body>
+</html>
